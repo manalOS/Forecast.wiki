@@ -10,7 +10,7 @@ Below we will describe the main functions in the project in order to help develo
 * The Google Maps API provides a geocoder class for geocoding from user input.
 When you first load the API, you will be allocated an initial quota of Geocoding requests. Once you have used this quota, additional requests will be rate-limited on a per-second basis.
  
-* the code `geocoder.geocode({'address': CityName})  ` 
+* The code `geocoder.geocode({'address': CityName})  ` 
 will convert 'addresses' into geographic coordinates which will be used to locate the city on the map  and return information associated to each it such as: Longitude, Latitude, Name
 
 * The Marker will be initialized with some options such as: position, title,Icon, animation..etc.
@@ -19,7 +19,7 @@ will convert 'addresses' into geographic coordinates which will be used to locat
 `$.getJSON(url + apiKey + "/" + lat + "," + lng + "?units=si", function(data) {`
 This function will return the Date, Max Temperature and Min temperature.
 
-* * The _apiKey _is provided from forecast API, check this site to know hot to get one:
+* The _apiKey _is provided from forecast API, check this site to know hot to get one:
 [https://api.forecast.io/forecast/](https://api.forecast.io/forecast/)
 
- the Url is set to : https://api.forecast.io/forecast/
+* The Url is set to : https://api.forecast.io/forecast/
