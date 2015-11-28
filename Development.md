@@ -23,3 +23,22 @@ This function will return the Date, Max Temperature and Min temperature.
 [https://api.forecast.io/forecast/](https://api.forecast.io/forecast/)
 
 * The Url is set to : https://api.forecast.io/forecast/
+
+
+## Class Main.Java:
+* This class is written in Java and will call the Source file Googlemap.html which contains the above functions
+* The main purpose of the class is to initialize Java Application window and run the code of googlemap file
+for example: set the java application window:
+`stage.setTitle("Forecast Application");`
+        `stage.setWidth(818);`
+        `stage.setHeight(645);`
+        
+* Call the resource file googlemap.html:
+`final URL map = getClass().getResource("googlemap.html");`
+        `webEngine.load(map.toExternalForm());`
+
+* The main function:
+`public static void main(String[] args) {`
+        `launch(args);`
+        
+    `}`
