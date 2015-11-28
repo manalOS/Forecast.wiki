@@ -4,7 +4,8 @@ Below we will describe the main functions in the project in order to help develo
 * This functions will initiate _Google Map _and will assigned some settings to it like: zoom, the center point of the map, and the map type.
 * The function will call **_addMarkers_** function in order to add markers to the map.
 
-## Function addMarkers: Will use _GeoCoder _provided for google maps
+## Function addMarkers:
+ Will use _GeoCoder _provided for google maps
 
 * The Google Maps API provides a geocoder class for geocoding from user input.
 When you first load the API, you will be allocated an initial quota of Geocoding requests. Once you have used this quota, additional requests will be rate-limited on a per-second basis.
