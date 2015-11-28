@@ -10,9 +10,9 @@ When the user click on the city name, the application displays today temperature
 #Contributing
 We are working on a set of Contributor Guides to make contributing to every aspect of Forecast as painfree as possible:
 
-1 [Contributing to development](https://github.com/manalOS/Forecast/wiki/Development)
-2 [Contributing to documentation](https://github.com/manalOS/Forecast/wiki/Documentation)
-3 [Contributing to translations ](https://github.com/manalOS/Forecast/wiki/Translations)(coming soon)
+* [Contributing to development](https://github.com/manalOS/Forecast/wiki/Development)
+* [Contributing to documentation](https://github.com/manalOS/Forecast/wiki/Documentation)
+* [Contributing to translations ](https://github.com/manalOS/Forecast/wiki/Translations)(coming soon)
 
 #Questions or need help?
 
