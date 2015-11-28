@@ -7,8 +7,12 @@ This wiki is the main source of documentation for developers working with (or co
 A Forecast application, displays the Saudi Arabia map containing the name of the main cities (Riyadh, Mecca, Dammam, Tabuk, Abha). 
 When the user click on the city name, the application displays today temperature (min,max and this moment temperature)
 
-#Project Descriptopn
-Please visit our [Documentation](https://github.com/manalOS/Forecast/wiki/Documentation) page in order to view more details about the project implementation
+#Contributing
+We are working on a set of Contributor Guides to make contributing to every aspect of Forecast as painfree as possible:
+
+1 [Contributing to development](https://github.com/manalOS/Forecast/wiki/Development)
+2 [Contributing to documentation](https://github.com/manalOS/Forecast/wiki/Documentation)
+3 [Contributing to translations ](https://github.com/manalOS/Forecast/wiki/Translations)(coming soon)
 
 #Questions or need help?
 
